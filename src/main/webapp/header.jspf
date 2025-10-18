@@ -1,0 +1,20 @@
+<%
+    // Déclaration d'une variable compteur statique
+    Integer count = (Integer)application.getAttribute("count");
+    if (count == null) {
+        count = 0; // initialisation
+    }
+    count++; // incrémenter à chaque affichage
+    application.setAttribute("count", count); // stocker dans le contexte application
+%>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ma Page JSP</title>
+</head>
+<body>
+<h1>Bienvenue sur la page</h1>
+<p>Compteur de visites : <%= count %></p>
+<hr>
